@@ -12,7 +12,7 @@ for review, reuse, and public reproducibility.
 ## Version
 
 - Code version: `v1.0`
-- Manuscript target: preprint / revised Geophysics submission, July 2026
+- Manuscript target: preprint, July 2026
 - Primary method: SGDS, a split diffusion-guided optimization scheme for FWI
 - Main pretrained checkpoint expected by the scripts: `model-300.pt`
 

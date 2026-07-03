@@ -1,0 +1,14 @@
+torch>=2.0
+torchaudio
+deepwave
+scipy
+numpy
+matplotlib
+hydra-core
+omegaconf
+einops
+ema-pytorch>=0.4.2
+accelerate
+tqdm
+pillow
+pyyaml
